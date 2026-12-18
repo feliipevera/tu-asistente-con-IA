@@ -12,12 +12,15 @@ export async function listFreeModels(): Promise<FreeModel[]> {
   const out: FreeModel[] = [];
   for await (const page of res) {
     for (const m of page.result.data) {
-      if (isFreeTextModel({
-        id: m.id,
-        pricing: m.pricing,
-        inputModalities: m.architecture.inputModalities as string[],
-        outputModalities: m.architecture.outputModalities as string[],
-      })) out.push({ id: m.id, name: m.name });
+      if (
+        isFreeTextModel({
+          id: m.id,
+          pricing: m.pricing,
+          inputModalities: m.architecture.inputModalities as string[],
+          outputModalities: m.architecture.outputModalities as string[],
+        })
+      )
+        out.push({ id: m.id, name: m.name });
     }
     break;
   }

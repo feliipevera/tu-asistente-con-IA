@@ -3,11 +3,48 @@
 export type Source = { label: string; url: string };
 
 const TOPICS: { keys: RegExp; sources: Source[] }[] = [
-  { keys: /delf[ií]n|inia|bufeo/i, sources: [{ label: "Animal Diversity Web · Delfín rosado", url: "https://animaldiversity.org/accounts/Inia_geoffrensis/" }] },
-  { keys: /jaguar/i, sources: [{ label: "San Diego Zoo Wildlife Alliance · Jaguar", url: "https://animals.sandiegozoo.org/animals/jaguar" }] },
-  { keys: /oso de anteojos|oso andino/i, sources: [{ label: "Smithsonian’s National Zoo · Oso andino", url: "https://nationalzoo.si.edu/animals/andean-bear" }] },
-  { keys: /cabeza|dolor|medic|salud|tomo/i, sources: [{ label: "MedlinePlus · Dolor de cabeza", url: "https://medlineplus.gov/spanish/ency/patientinstructions/000303.htm" }] },
-  { keys: /loro|silvestre|tr[aá]fico|permiso|quedarme/i, sources: [{ label: "Ministerio de Ambiente de Colombia", url: "https://www.minambiente.gov.co/" }] },
+  {
+    keys: /delf[ií]n|inia|bufeo/i,
+    sources: [
+      {
+        label: "Animal Diversity Web · Delfín rosado",
+        url: "https://animaldiversity.org/accounts/Inia_geoffrensis/",
+      },
+    ],
+  },
+  {
+    keys: /jaguar/i,
+    sources: [
+      {
+        label: "San Diego Zoo Wildlife Alliance · Jaguar",
+        url: "https://animals.sandiegozoo.org/animals/jaguar",
+      },
+    ],
+  },
+  {
+    keys: /oso de anteojos|oso andino/i,
+    sources: [
+      {
+        label: "Smithsonian’s National Zoo · Oso andino",
+        url: "https://nationalzoo.si.edu/animals/andean-bear",
+      },
+    ],
+  },
+  {
+    keys: /cabeza|dolor|medic|salud|tomo/i,
+    sources: [
+      {
+        label: "MedlinePlus · Dolor de cabeza",
+        url: "https://medlineplus.gov/spanish/ency/patientinstructions/000303.htm",
+      },
+    ],
+  },
+  {
+    keys: /loro|silvestre|tr[aá]fico|permiso|quedarme/i,
+    sources: [
+      { label: "Ministerio de Ambiente de Colombia", url: "https://www.minambiente.gov.co/" },
+    ],
+  },
 ];
 
 const GENERAL: Source[] = [
@@ -18,6 +55,8 @@ const GENERAL: Source[] = [
 export function sourcesFor(question: string): Source[] {
   const found = TOPICS.filter((t) => t.keys.test(question)).flatMap((t) => t.sources);
   const q = encodeURIComponent(question.slice(0, 120));
-  const search: Source[] = [{ label: "Buscar en GBIF (registros científicos)", url: `https://www.gbif.org/search?q=${q}` }];
+  const search: Source[] = [
+    { label: "Buscar en GBIF (registros científicos)", url: `https://www.gbif.org/search?q=${q}` },
+  ];
   return [...found, ...GENERAL, ...search];
 }

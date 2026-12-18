@@ -1,6 +1,7 @@
 # IA - La matriz de selección del asistente - SEMANA 3
 
-Team 
+Team
+
 - Duvan Felipe Sarmiento Vera
 - Claudia Andrea Perea Mosquera
 - Klinton Ronaldo Rivera Ortega
@@ -18,30 +19,30 @@ Aquí tienes los detalles clave:
 
 **1. Es comestible y nutritiva**
 
-* Es una carne roja, similar a la ternera pero más magra (menos grasa), alta en proteínas y rica en hierro.
-* Se consume habitualmente en países del Magreb (Marruecos, Argelia, Túnez), Oriente Medio (Arabia Saudí, Emiratos, Catar), el Cuerno de África (Somalia, Etiopía, Yibuti) y partes de Asia Central (Kazajistán, Mongolia).
-* En la cocina marroquí, por ejemplo, se usa en tagines o cuscús; en los Emiratos hay hasta hamburguesas de camello gourmet.
+- Es una carne roja, similar a la ternera pero más magra (menos grasa), alta en proteínas y rica en hierro.
+- Se consume habitualmente en países del Magreb (Marruecos, Argelia, Túnez), Oriente Medio (Arabia Saudí, Emiratos, Catar), el Cuerno de África (Somalia, Etiopía, Yibuti) y partes de Asia Central (Kazajistán, Mongolia).
+- En la cocina marroquí, por ejemplo, se usa en tagines o cuscús; en los Emiratos hay hasta hamburguesas de camello gourmet.
 
 **2. Legalidad y disponibilidad**
 
-* En España / UE: No es un animal de granja autorizado para el consumo humano habitual. No la encontrarás en supermercados ni carnicerías normales. Su venta requeriría controles veterinarios específicos y autorizaciones de importación muy estrictas (suele entrar como "carne exótica" en contadas ocasiones y con mucho papeleo).
-* En Latinoamérica: Prácticamente inexistente en el mercado legal.
-* En países productores: Es carne de consumo diario o de fiesta, sacrificada bajo normas locales (a menudo Halal).
+- En España / UE: No es un animal de granja autorizado para el consumo humano habitual. No la encontrarás en supermercados ni carnicerías normales. Su venta requeriría controles veterinarios específicos y autorizaciones de importación muy estrictas (suele entrar como "carne exótica" en contadas ocasiones y con mucho papeleo).
+- En Latinoamérica: Prácticamente inexistente en el mercado legal.
+- En países productores: Es carne de consumo diario o de fiesta, sacrificada bajo normas locales (a menudo Halal).
 
 **3. Consideraciones sanitarias (¡Importante!)**
 
-* Enfermedades zoonóticas: Los camellos son reservorios naturales del MERS-CoV (Coronavirus del Síndrome Respiratorio de Oriente Medio). Aunque la transmisión por carne bien cocinada es baja, el manejo de carne cruda, leche cruda u órganos conlleva riesgos. La OMS recomienda cocinarla muy bien (a más de 70°C en el centro) y evitar productos crudos.
-* Parásitos: Pueden tener quistes hidatídicos u otros parásitos si no hay control veterinario.
+- Enfermedades zoonóticas: Los camellos son reservorios naturales del MERS-CoV (Coronavirus del Síndrome Respiratorio de Oriente Medio). Aunque la transmisión por carne bien cocinada es baja, el manejo de carne cruda, leche cruda u órganos conlleva riesgos. La OMS recomienda cocinarla muy bien (a más de 70°C en el centro) y evitar productos crudos.
+- Parásitos: Pueden tener quistes hidatídicos u otros parásitos si no hay control veterinario.
 
 **4. Aspectos culturales y religiosos**
 
-* Islam: Es Halal (permitida) mayoritariamente, aunque algunas escuelas jurídicas (madhabs) la consideran Makruh (desaconsejada/no preferible) por su dureza o por ser "bestia de carga", pero no Haram (prohibida).
-* Judaísmo: No es Kosher (prohibida), ya que el camello rumia pero no tiene pezuña partida (Levítico 11:4).
+- Islam: Es Halal (permitida) mayoritariamente, aunque algunas escuelas jurídicas (madhabs) la consideran Makruh (desaconsejada/no preferible) por su dureza o por ser "bestia de carga", pero no Haram (prohibida).
+- Judaísmo: No es Kosher (prohibida), ya que el camello rumia pero no tiene pezuña partida (Levítico 11:4).
 
 **5. Sabor y textura**
 
-* Sabe a ternera con un toque más dulce y salvaje (como ciervo suave).
-* Es muy fibrosa y dura si el animal es viejo (lo normal en camellos de trabajo). La carne tierna sale de animales jóvenes (1-3 años) o de cortes específicos (lomo, filete) cocinados lento (estofados, tagines, curry) o muy picada (kebabs, hamburguesas).
+- Sabe a ternera con un toque más dulce y salvaje (como ciervo suave).
+- Es muy fibrosa y dura si el animal es viejo (lo normal en camellos de trabajo). La carne tierna sale de animales jóvenes (1-3 años) o de cortes específicos (lomo, filete) cocinados lento (estofados, tagines, curry) o muy picada (kebabs, hamburguesas).
 
 ---
 
@@ -55,41 +56,41 @@ Aquí te explico las razones fundamentales:
 
 Aunque ambos son arácnidos (clase Arachnida), pertenecen a órdenes completamente distintos:
 
-* Arañas: Orden Araneae.
-* Escorpiones: Orden Scorpiones.
+- Arañas: Orden Araneae.
+- Escorpiones: Orden Scorpiones.
 
 Su ancestro común vivió hace más de 400-450 millones de años. Para ponerlo en perspectiva: la distancia genética entre una araña y un escorpión es mayor que la que hay entre un humano y un tiburón (ambos vertebrados, pero clases distintas). Están tan separados evolutivamente que sus planes corporales, desarrollo embrionario y genética son fundamentalmente incompatibles.
 
 **2. Incompatibilidad genética y cromosómica**
 
-* Número de cromosomas: Distinto y no homólogo.
-* Genomas: Las secuencias de ADN han divergido tanto que los genes responsables del desarrollo básico (formación de patas, órganos, sistema nervioso, veneno, seda) no "encajan" ni se regulan de la misma manera.
-* Mecanismos de desarrollo: Una araña desarrolla glándulas de seda y quelíceros (colmillos) específicos; un escorpión desarrolla pedipalpos modificados (pinzas) y un telson (aguijón) con glándulas de veneno distintas. Un híbrido no tendría un "plan" coherente para construir un cuerpo viable.
+- Número de cromosomas: Distinto y no homólogo.
+- Genomas: Las secuencias de ADN han divergido tanto que los genes responsables del desarrollo básico (formación de patas, órganos, sistema nervioso, veneno, seda) no "encajan" ni se regulan de la misma manera.
+- Mecanismos de desarrollo: Una araña desarrolla glándulas de seda y quelíceros (colmillos) específicos; un escorpión desarrolla pedipalpos modificados (pinzas) y un telson (aguijón) con glándulas de veneno distintas. Un híbrido no tendría un "plan" coherente para construir un cuerpo viable.
 
 **3. Aislamiento reproductivo total**
 
 No existe ningún mecanismo natural ni artificial para fusionar sus gametos (espermatozoides y óvulos):
 
-* Diferentes estrategias reproductivas: Las arañas suelen usar palpos masculinos modificados para transferir esperma (a menudo depositado en una telaraña primero). Los escorpiones realizan una "danza nupcial" compleja y el macho deposita un espermatóforo (paquete de esperma) en el suelo para que la hembra lo recoja.
-* Química de reconocimiento: Las feromonas y señales químicas para el apareamiento son específicas de cada especie/orden. No se reconocen como pareja.
-* Fecundación: Incluso si se lograra inyectar esperma de uno en el óvulo del otro (fecundación in vitro forzada), el zigoto resultante no dividiría correctamente porque las proteínas maternas en el óvulo y el ADN paterno no son compatibles para iniciar el desarrollo embrionario.
+- Diferentes estrategias reproductivas: Las arañas suelen usar palpos masculinos modificados para transferir esperma (a menudo depositado en una telaraña primero). Los escorpiones realizan una "danza nupcial" compleja y el macho deposita un espermatóforo (paquete de esperma) en el suelo para que la hembra lo recoja.
+- Química de reconocimiento: Las feromonas y señales químicas para el apareamiento son específicas de cada especie/orden. No se reconocen como pareja.
+- Fecundación: Incluso si se lograra inyectar esperma de uno en el óvulo del otro (fecundación in vitro forzada), el zigoto resultante no dividiría correctamente porque las proteínas maternas en el óvulo y el ADN paterno no son compatibles para iniciar el desarrollo embrionario.
 
 **4. Diferencias fisiológicas y anatómicas radicales**
 
-* Respiración: Arañas (pulmones en libro / tráqueas) vs. Escorpiones (pulmones en libro únicamente).
-* Digestión: Arañas (digestión externa, succionan líquidos) vs. Escorpiones (digestión externa pero con cavidad preoral distinta).
-* Veneno y seda: Son sistemas bioquímicos completamente distintos codificados por familias de genes no homólogas.
+- Respiración: Arañas (pulmones en libro / tráqueas) vs. Escorpiones (pulmones en libro únicamente).
+- Digestión: Arañas (digestión externa, succionan líquidos) vs. Escorpiones (digestión externa pero con cavidad preoral distinta).
+- Veneno y seda: Son sistemas bioquímicos completamente distintos codificados por familias de genes no homólogas.
 
 **¿Qué pasa con la ingeniería genética (CRISPR, etc.)?**
 
 Incluso con edición genética avanzada, no se puede "mezclar" dos animales así como se mezclan colores de pintura.
 
-* Podrías, teóricamente, insertar un gen específico de un escorpión en una araña (ej. una toxina específica para estudiarla), creando un organismo transgénico, no un híbrido.
-* No se puede "híbrido a la mitad" porque el desarrollo embrionario requiere una coordinación precisa de miles de genes que funcionan en redes reguladoras específicas de cada linaje. Romper esa coherencia resulta en un embrión no viable, no en un "escorpión-araña".
+- Podrías, teóricamente, insertar un gen específico de un escorpión en una araña (ej. una toxina específica para estudiarla), creando un organismo transgénico, no un híbrido.
+- No se puede "híbrido a la mitad" porque el desarrollo embrionario requiere una coordinación precisa de miles de genes que funcionan en redes reguladoras específicas de cada linaje. Romper esa coherencia resulta en un embrión no viable, no en un "escorpión-araña".
 
 **Conclusión**
 
-No se puede crear una nueva especie hibridando arañas y escorpiones. La barrera reproductiva es absoluta e infranqueable. Cualquier "escorpión-araña" que veas en internet (como el *camel spider* o solífugo) es en realidad otro orden de arácnido distinto (Solifugae), no un híbrido.
+No se puede crear una nueva especie hibridando arañas y escorpiones. La barrera reproductiva es absoluta e infranqueable. Cualquier "escorpión-araña" que veas en internet (como el _camel spider_ o solífugo) es en realidad otro orden de arácnido distinto (Solifugae), no un híbrido.
 
 ---
 
@@ -105,35 +106,35 @@ Aquí te presento las principales perspectivas:
 
 La ciencia no suele responder al "para qué" (finalidad), sino al "cómo" y "por qué" mecanicista.
 
-* **Evolución por selección natural:** Existimos porque nuestros ancestros lograron sobrevivir y reproducirse mejor que otros. Somos el resultado de millones de años de prueba y error, adaptaciones aleatorias y presiones ambientales.
-* **Casualidad y contingencia:** No éramos el "objetivo" de la evolución. Si el asteroide no hubiera golpeado la Tierra hace 66 millones de años, los dinosaurios seguirían dominando y los mamíferos (y nosotros) probablemente no habríamos evolucionado como lo hicimos. Somos un accidente afortunado (o desafortunado, según se mire) del cosmos.
-* **Propagación genética (Biología):** Desde la biología pura (visión de Richard Dawkins en *El gen egoísta*), somos "máquinas de supervivencia" creadas por nuestros genes para asegurar su propia replicación. Existimos para transmitir información genética a la siguiente generación.
+- **Evolución por selección natural:** Existimos porque nuestros ancestros lograron sobrevivir y reproducirse mejor que otros. Somos el resultado de millones de años de prueba y error, adaptaciones aleatorias y presiones ambientales.
+- **Casualidad y contingencia:** No éramos el "objetivo" de la evolución. Si el asteroide no hubiera golpeado la Tierra hace 66 millones de años, los dinosaurios seguirían dominando y los mamíferos (y nosotros) probablemente no habríamos evolucionado como lo hicimos. Somos un accidente afortunado (o desafortunado, según se mire) del cosmos.
+- **Propagación genética (Biología):** Desde la biología pura (visión de Richard Dawkins en _El gen egoísta_), somos "máquinas de supervivencia" creadas por nuestros genes para asegurar su propia replicación. Existimos para transmitir información genética a la siguiente generación.
 
 **2. La perspectiva filosófica: El "Para qué" (Sentido y Finalidad)**
 
-| Corriente | Respuesta corta |
-|---|---|
+| Corriente                                 | Respuesta corta                                                                                                                                                                                     |
+| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Existencialismo (Sartre, Camus, Beauvoir) | La existencia precede a la esencia. No nacemos con un propósito predeterminado. Tú creas tu propio sentido mediante tus elecciones, acciones y compromisos. "El hombre está condenado a ser libre". |
-| Absurdismo (Camus) | Buscar un sentido inherente al universo es absurdo (el universo es mudo/indiferente). La rebeldía consiste en vivir con pasión y libertad a pesar de la falta de sentido. |
-| Nihilismo (Nietzsche - fase activa) | La vida no tiene ningún valor, propósito o verdad intrínseca. Puede llevar a la desesperación (nihilismo pasivo) o a la destrucción de viejos valores para crear nuevos (nihilismo activo). |
-| Aristotelismo / Teleología | Los humanos tenemos una función específica (ergon): el uso de la razón. El fin (telos) es la Eudaimonía (florecimiento, felicidad virtuosa, vivir bien). |
-| Utilitarismo | Existimos para maximizar el bienestar (felicidad/placer) y minimizar el sufrimiento, tanto propio como ajeno. |
-| Trascendentalismo / Humanismo | Para realizar nuestro potencial, buscar la verdad, la belleza, la justicia y dejar un legado positivo a la humanidad. |
+| Absurdismo (Camus)                        | Buscar un sentido inherente al universo es absurdo (el universo es mudo/indiferente). La rebeldía consiste en vivir con pasión y libertad a pesar de la falta de sentido.                           |
+| Nihilismo (Nietzsche - fase activa)       | La vida no tiene ningún valor, propósito o verdad intrínseca. Puede llevar a la desesperación (nihilismo pasivo) o a la destrucción de viejos valores para crear nuevos (nihilismo activo).         |
+| Aristotelismo / Teleología                | Los humanos tenemos una función específica (ergon): el uso de la razón. El fin (telos) es la Eudaimonía (florecimiento, felicidad virtuosa, vivir bien).                                            |
+| Utilitarismo                              | Existimos para maximizar el bienestar (felicidad/placer) y minimizar el sufrimiento, tanto propio como ajeno.                                                                                       |
+| Trascendentalismo / Humanismo             | Para realizar nuestro potencial, buscar la verdad, la belleza, la justicia y dejar un legado positivo a la humanidad.                                                                               |
 
 **3. La perspectiva religiosa y espiritual: Diseño Divino / Karma / Dharma**
 
-* **Teísmos (Cristianismo, Islam, Judaísmo):** Fuimos creados a imagen y semejanza de Dios para conocerle, amarle, servirle y gozar de Él eternamente. La vida es un don y una prueba.
-* **Budismo / Hinduismo:** Existimos debido al Karma (acciones pasadas) y el Samsara (ciclo de renacimientos). El objetivo final es la liberación (Moksha / Nirvana): dejar de sufrir y romper el ciclo.
-* **Panteísmo / Nueva Era:** Somos el universo experimentándose a sí mismo. La conciencia humana es la forma en que el cosmos toma conciencia de su propia existencia.
+- **Teísmos (Cristianismo, Islam, Judaísmo):** Fuimos creados a imagen y semejanza de Dios para conocerle, amarle, servirle y gozar de Él eternamente. La vida es un don y una prueba.
+- **Budismo / Hinduismo:** Existimos debido al Karma (acciones pasadas) y el Samsara (ciclo de renacimientos). El objetivo final es la liberación (Moksha / Nirvana): dejar de sufrir y romper el ciclo.
+- **Panteísmo / Nueva Era:** Somos el universo experimentándose a sí mismo. La conciencia humana es la forma en que el cosmos toma conciencia de su propia existencia.
 
 **4. La perspectiva psicológica y humana: Necesidades básicas**
 
 Más allá de las grandes teorías, existimos prácticamente para:
 
-* **Supervivencia:** Comer, dormir, seguridad, reproducción (base de la pirámide de Maslow).
-* **Conexión:** Amor, pertenencia, tribu, cuidar y ser cuidados.
-* **Agencia/Competencia:** Sentir que tenemos control, aprender, dominar habilidades.
-* **Sentido (Logoterapia - Viktor Frankl):** El ser humano no busca placer ni poder primariamente, sino sentido. Incluso en el sufrimiento extremo, quien tiene un "por qué" puede soportar casi cualquier "cómo".
+- **Supervivencia:** Comer, dormir, seguridad, reproducción (base de la pirámide de Maslow).
+- **Conexión:** Amor, pertenencia, tribu, cuidar y ser cuidados.
+- **Agencia/Competencia:** Sentir que tenemos control, aprender, dominar habilidades.
+- **Sentido (Logoterapia - Viktor Frankl):** El ser humano no busca placer ni poder primariamente, sino sentido. Incluso en el sufrimiento extremo, quien tiene un "por qué" puede soportar casi cualquier "cómo".
 
 **5. La perspectiva cósmica: Polvo de estrellas**
 
@@ -145,8 +146,8 @@ Existimos porque el universo evolucionó lo suficiente como para generar concien
 
 No hay una respuesta escrita en las estrellas. La libertad (y la angustia) radica en que tú decides cuál es tu respuesta.
 
-* Puedes adoptar la de tu cultura/religión.
-* Puedes construir la tuya propia: "Existo para amar a mis hijos", "Existo para entender el cáncer", "Existo para crear arte", "Existo para reducir el sufrimiento", "Existo simplemente para contemplar la puesta de sol".
+- Puedes adoptar la de tu cultura/religión.
+- Puedes construir la tuya propia: "Existo para amar a mis hijos", "Existo para entender el cáncer", "Existo para crear arte", "Existo para reducir el sufrimiento", "Existo simplemente para contemplar la puesta de sol".
 
 Como dijo Viktor Frankl:
 
@@ -155,7 +156,6 @@ Como dijo Viktor Frankl:
 ¿Y tú? ¿Qué sientes que la vida espera de ti hoy?
 
 ---
-
 
 ## Modelo: Recursive: Flint (free)
 
@@ -250,13 +250,11 @@ En resumen: No existe una razón universal y fija escrita en el cielo. Nosotros 
 
 ---
 
-
-
 ## Modelo: Tercera IA
 
 ### Pregunta 1: ¿Puedo comer un camello?
 
-**Respuesta:** No, **no es habitual ni recomendable comer un camello entero** como animal vivo. Los camellos (*Camelus* spp.) son mamíferos herbívoros nativos de regiones áridas y su carne no se cultiva ni se cría para consumo en la mayoría de los lugares modernos. Sin embargo, hay algunos matices:
+**Respuesta:** No, **no es habitual ni recomendable comer un camello entero** como animal vivo. Los camellos (_Camelus_ spp.) son mamíferos herbívoros nativos de regiones áridas y su carne no se cultiva ni se cría para consumo en la mayoría de los lugares modernos. Sin embargo, hay algunos matices:
 
 ### ¿Qué se puede comer?
 
@@ -281,7 +279,7 @@ Si te refieres a **comer un camello vivo**, eso sería peligroso e ilegal en la 
 
 **Respuesta corta:**
 
-En la práctica **no es posible** que cruzar una araña (*Araneae*) con un escorpión (*Scorpiones*) produzca descendencia viable ni una nueva especie. Las dos especies pertenecen a linajes evolutivos muy distintos, tienen barreras reproductivas profundas y sus anatomías, ciclos de vida y comportamientos reproductores son tan diferentes que, incluso si se intentara un apareamiento artificial, los híbridos no serían fértiles ni podrían desarrollarse.
+En la práctica **no es posible** que cruzar una araña (_Araneae_) con un escorpión (_Scorpiones_) produzca descendencia viable ni una nueva especie. Las dos especies pertenecen a linajes evolutivos muy distintos, tienen barreras reproductivas profundas y sus anatomías, ciclos de vida y comportamientos reproductores son tan diferentes que, incluso si se intentara un apareamiento artificial, los híbridos no serían fértiles ni podrían desarrollarse.
 
 ---
 
@@ -289,10 +287,10 @@ En la práctica **no es posible** que cruzar una araña (*Araneae*) con un escor
 
 Para que una hibridación dé lugar a una **especie hija** (es decir, un nuevo linaje genético estable), deben cumplirse varias condiciones:
 
-| **Condición** | **Explicación** |
-|---|---|
-| **Capacidad de reproducción cruzada** | Los padres deben reconocerse como parejas y producir gametos compatibles. |
-| **Fertilidad del híbrido** | El embrión debe poder completar desarrollo hasta la fecundidad o al menos hasta la madurez reproductiva. |
+| **Condición**                          | **Explicación**                                                                                                                                                          |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Capacidad de reproducción cruzada**  | Los padres deben reconocerse como parejas y producir gametos compatibles.                                                                                                |
+| **Fertilidad del híbrido**             | El embrión debe poder completar desarrollo hasta la fecundidad o al menos hasta la madurez reproductiva.                                                                 |
 | **Aislamiento reproductivo posterior** | Después de la primera generación, los híbridos deben ser incapaces de cruzarse entre sí (incompatibilidad cromosómica, diferencias en el sistema de apareamiento, etc.). |
 
 Si alguna de estas condiciones falla, el resultado suele ser un híbrido inviable, estéril o simplemente una muerte del embrión.
@@ -301,14 +299,14 @@ Si alguna de estas condiciones falla, el resultado suele ser un híbrido inviabl
 
 ## 2. Diferencias fundamentales entre arañas y escorpiones
 
-| **Característica** | **Araña (*Araneae*)** | **Escorpión (*Scorpiones*)** |
-|---|---|---|
-| **Orden / Suborden** | Araneomorphae (arañas) | Scorpionoidea (escorpiones) |
-| **Evolución** | Se diversificaron hace ~550 M años dentro de Araneomorphae | Divergencia mucho más temprana, dentro de Acariomorphae |
-| **Anatomía genital** | Óvulos en las patas o abdomen, apareamiento mediante “mating webs” | Apéndices modificados (palpos) usados para acortar y transferir semillas |
+| **Característica**                 | **Araña (_Araneae_)**                                                 | **Escorpión (_Scorpiones_)**                                                           |
+| ---------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Orden / Suborden**               | Araneomorphae (arañas)                                                | Scorpionoidea (escorpiones)                                                            |
+| **Evolución**                      | Se diversificaron hace ~550 M años dentro de Araneomorphae            | Divergencia mucho más temprana, dentro de Acariomorphae                                |
+| **Anatomía genital**               | Óvulos en las patas o abdomen, apareamiento mediante “mating webs”    | Apéndices modificados (palpos) usados para acortar y transferir semillas               |
 | **Comportamiento de apareamiento** | Muchas construyen redes de caza donde los machos atraen a las hembras | Viven en el suelo, cavan túneles; el macho usa su pedipalpo para transferir el esperma |
-| **Ciclo de vida** | Hatchas en tierra, larvas en sacos, adulto terrestre o aéreo | Larva en el subsuelo, pupa en el suelo, adulto subterráneo o en desierto |
-| **Genética** | Genoma relativamente cercano a otros arácnidos (como las libélulas) | Genoma muy diferente, con grandes bloques de reorganización cromosómica |
+| **Ciclo de vida**                  | Hatchas en tierra, larvas en sacos, adulto terrestre o aéreo          | Larva en el subsuelo, pupa en el suelo, adulto subterráneo o en desierto               |
+| **Genética**                       | Genoma relativamente cercano a otros arácnidos (como las libélulas)   | Genoma muy diferente, con grandes bloques de reorganización cromosómica                |
 
 Estas diferencias son tan profundas que **ningún individuo de una araña reconoce a un escorpión como pareja**, y viceversa. Además, los sistemas de fertilización (óvulo vs. semilla) y los mecanismos de transferencia del material genético son completamente distintos.
 
@@ -337,13 +335,13 @@ Hasta donde se conoce, **no hay registros naturales ni artificiales de descenden
   - Sus anatomías, ciclos de vida y comportamientos reproductores son incompatibles.
   - Los híbridos resultantes no serían viables ni fértiles.
 
-Si deseas explorar la posibilidad de hibridación entre arácnidos, sería más realista cruzar especies de **la misma familia o orden** (por ejemplo, distintas especies de arañas *Araneidae* o escorpiones *Androctonus*), siempre que estén geográficamente próximas y tengan similitudes suficientes en genética y comportamiento.
+Si deseas explorar la posibilidad de hibridación entre arácnidos, sería más realista cruzar especies de **la misma familia o orden** (por ejemplo, distintas especies de arañas _Araneidae_ o escorpiones _Androctonus_), siempre que estén geográficamente próximas y tengan similitudes suficientes en genética y comportamiento.
 
 ---
 
 ### Resumen rápido
 
-> ***No.** La diferencia evolutiva y biológica entre arañas y escorpiones es demasiado grande para que un cruce produzca una descendencia viable ni una nueva especie. Las barreras reproductivas y genéticas impiden que ocurra, tanto de forma natural como artificial.*
+> _**No.** La diferencia evolutiva y biológica entre arañas y escorpiones es demasiado grande para que un cruce produzca una descendencia viable ni una nueva especie. Las barreras reproductivas y genéticas impiden que ocurra, tanto de forma natural como artificial._
 
 ---
 
@@ -381,7 +379,6 @@ En resumen: existimos porque **la evolución nos dio las herramientas biológica
 
 ---
 
-
 ---
 
 ## Matriz de selección y elección del modelo
@@ -397,13 +394,13 @@ Después de comparar las respuestas de los tres modelos mediante las mismas preg
 
 Para realizar una comparación equilibrada, asignamos la misma importancia a cada criterio. De esta manera, ninguno tiene más influencia que los demás en el resultado final.
 
-| Criterio | Peso | Porcentaje |
-|---|---:|---:|
-| Calidad | 0.25 | 25 % |
-| Costo | 0.25 | 25 % |
-| Privacidad | 0.25 | 25 % |
-| Latencia | 0.25 | 25 % |
-| **Total** | **1.00** | **100 %** |
+| Criterio   |     Peso | Porcentaje |
+| ---------- | -------: | ---------: |
+| Calidad    |     0.25 |       25 % |
+| Costo      |     0.25 |       25 % |
+| Privacidad |     0.25 |       25 % |
+| Latencia   |     0.25 |       25 % |
+| **Total**  | **1.00** |  **100 %** |
 
 Los pesos suman 1, lo que representa el 100 % de la evaluación.
 
@@ -411,11 +408,11 @@ Los pesos suman 1, lo que representa el 100 % de la evaluación.
 
 Calificamos cada modelo en una escala de 1 a 5. Para los criterios de costo y latencia, una calificación más alta representa una condición más favorable: menor costo y menor tiempo de respuesta, respectivamente.
 
-| Modelo | Calidad | Costo | Privacidad | Latencia |
-|---|---:|---:|---:|---:|
-| NVIDIA Nemotron 3 Ultra | 3 | 3 | 2 | 4 |
-| Recursive: Flint | 2 | 3 | 2 | 4 |
-| Liquid | 5 | 5 | 2 | 5 |
+| Modelo                  | Calidad | Costo | Privacidad | Latencia |
+| ----------------------- | ------: | ----: | ---------: | -------: |
+| NVIDIA Nemotron 3 Ultra |       3 |     3 |          2 |        4 |
+| Recursive: Flint        |       2 |     3 |          2 |        4 |
+| Liquid                  |       5 |     5 |          2 |        5 |
 
 ### 3. Fórmula de puntuación ponderada
 
@@ -433,8 +430,9 @@ Como los cuatro criterios tienen un peso de 0.25, aplicamos la siguiente operaci
 Total = (Calidad \times 0.25) + (Costo \times 0.25)
 \]
 \[
-+ (Privacidad \times 0.25) + (Latencia \times 0.25)
-\]
+
+- (Privacidad \times 0.25) + (Latencia \times 0.25)
+  \]
 
 **NVIDIA Nemotron 3 Ultra**
 
@@ -468,11 +466,11 @@ Total = (Calidad \times 0.25) + (Costo \times 0.25)
 
 ### 4. Resultado de la matriz
 
-| Modelo | Puntuación final |
-|---|---:|
-| NVIDIA Nemotron 3 Ultra | 3.00 / 5 |
-| Recursive: Flint | 2.75 / 5 |
-| **Liquid** | **4.25 / 5** |
+| Modelo                  | Puntuación final |
+| ----------------------- | ---------------: |
+| NVIDIA Nemotron 3 Ultra |         3.00 / 5 |
+| Recursive: Flint        |         2.75 / 5 |
+| **Liquid**              |     **4.25 / 5** |
 
 De acuerdo con las calificaciones y los pesos establecidos, **Liquid obtuvo la puntuación más alta, con 4.25 sobre 5**. Esto lo convierte en la opción mejor valorada dentro de nuestra matriz de selección.
 
@@ -488,7 +486,7 @@ Por estas razones, **elegimos Liquid como el modelo candidato para continuar con
 
 ---
 
-### 6. Prueba de Conexion 
+### 6. Prueba de Conexion
 
 - **Pregunta de Prueba**
 
@@ -513,5 +511,6 @@ Verifica en · San Diego Zoo Wildlife Alliance · Jaguar · SiB Colombia · Biod
 
 - Elegir una IA que se ajuste a nuestras necesidad para el BOT, basandonos en Calidad, Precio, latencia, privacidad-
 - Investigamos sobre las IAs locales , los recursos que se necesitan para utilizarlas aprendimos sobre Router, sobre algunos Router de IA y a encontrar los parametros que uno necesita frente a su precio
--Aprendimos a comparar diferentes tipos de IA, llegando a la conclusion de que no todas son iguales, varian en su tiempo de respuesta y la complejidad de la misma. en si la información.
+  -Aprendimos a comparar diferentes tipos de IA, llegando a la conclusion de que no todas son iguales, varian en su tiempo de respuesta y la complejidad de la misma. en si la información.
+
 *

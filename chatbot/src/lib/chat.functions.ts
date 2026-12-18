@@ -22,7 +22,11 @@ export const getFreeModels = createServerFn({ method: "GET" }).handler(async () 
 });
 
 const schema = z.object({
-  model: z.string().min(1).max(200).regex(/:free$/),
+  model: z
+    .string()
+    .min(1)
+    .max(200)
+    .regex(/:free$/),
   messages: z
     .array(z.object({ role: z.enum(["user", "assistant"]), content: z.string().min(1).max(4000) }))
     .min(1)
