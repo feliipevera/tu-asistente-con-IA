@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maqueta inicial de Sonic, un asistente educativo sobre fauna colombiana.">
+  <title>Sonic | Maqueta del asistente</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #0d1724; color: #f3f6f4; }
+    header { padding: 22px 7%; background: #142638; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    h1, h2, p { margin-top: 0; }
+    header p { margin: 5px 0 0; color: #b9c9ce; }
+    main { width: min(920px, 90%); margin: 48px auto; }
+    .intro, .chat, .suggestion { background: #1b3041; border: 1px solid #345064; border-radius: 16px; padding: 24px; }
+    .intro { margin-bottom: 20px; }
+    .tag { color: #b8e6a3; font-size: .9rem; }
+    .chat { min-height: 210px; }
+    .answer { background: #263e50; padding: 16px; border-radius: 12px; line-height: 1.6; }
+    .sources { color: #c4d5dc; font-size: .9rem; }
+    a { color: #b8e6a3; }
+    .suggestions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+    button { width: 100%; border: 1px solid #789b83; background: #b8e6a3; color: #142638; border-radius: 10px; padding: 13px; font-weight: bold; cursor: pointer; }
+    footer { color: #b9c9ce; text-align: center; padding: 24px; font-size: .9rem; }
+    @media (max-width: 650px) { header { align-items: flex-start; flex-direction: column; } .suggestions { grid-template-columns: 1fr; } main { margin: 26px auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Sonic</strong><p>Asistente educativo sobre fauna colombiana</p></div>
+    <span class="tag">Maqueta inicial en HTML</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="tag">Conoce la biodiversidad de Colombia</p>
+      <h1>Explora y aprende con Sonic</h1>
+      <p>Esta maqueta presenta la idea de un asistente que responde preguntas sobre animales colombianos y orienta a las personas hacia fuentes para seguir aprendiendo.</p>
+    </section>
+    <section class="chat" aria-label="Ejemplo de conversacion">
+      <h2>Conversacion de ejemplo</h2>
+      <p><strong>Tu pregunta:</strong> ¿Que es el oso de anteojos?</p>
+      <div class="answer">
+        <strong>Respuesta de ejemplo:</strong>
+        <p>El oso de anteojos es un mamifero que habita principalmente en los bosques y montanas de los Andes. Es importante proteger los lugares donde vive.</p>
+        <p class="sources">Fuente para consultar: <a href="https://nationalzoo.si.edu/animals/andean-bear" target="_blank" rel="noreferrer">Smithsonian's National Zoo</a>.</p>
+      </div>
+      <p class="tag">En la aplicacion funcional, las respuestas se generan mediante un modelo de IA.</p>
+    </section>
+    <section class="suggestions" aria-label="Preguntas sugeridas">
+      <button type="button">¿Que come el jaguar?</button>
+      <button type="button">¿Donde vive el delfin rosado?</button>
+      <button type="button">¿Como podemos cuidar la fauna?</button>
+    </section>
+  </main>
+  <footer>Maqueta visual inicial de Sonic · Proyecto educativo</footer>
+</body>
+</html>
