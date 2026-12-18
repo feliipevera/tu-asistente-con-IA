@@ -1,31 +1,33 @@
-# Sonic build with Lovable
+# Sonic — codigo de la aplicacion
 
-This project was built with [Lovable](https://lovable.dev).
+Esta carpeta contiene la aplicacion funcional del asistente Sonic.
 
-## Build with Lovable
+## Tecnologias
+- React y TypeScript
+- TanStack Start
+- Tailwind CSS
+- OpenRouter para acceder a modelos gratuitos de IA
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Ejecutar localmente
+Necesitas Node.js 20 o superior y npm.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+```bash
+npm install
+```
 
-## Development
+Configura `OPENROUTER_API_KEY` como variable de entorno del servidor. No publiques la clave ni la escribas directamente en el codigo. En PowerShell puedes configurarla solo para la terminal actual:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```powershell
+$env:OPENROUTER_API_KEY="TU_CLAVE"
 npm run dev
 ```
-after you need configurate the api key in open router `https://openrouter.ai/workspaces/default/keys` an create a .env file
 
-## Built with
+## Comprobaciones
+```bash
+npm run test
+npm run lint
+npm run build
+```
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
-
+## Documentacion
+Consulta el [README principal](../README.md) y [COMO-USAR.md](./COMO-USAR.md) para conocer el proyecto y sus instrucciones.
