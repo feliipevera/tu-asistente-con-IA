@@ -47,3 +47,95 @@ Necesitas internet para abrir los enlaces externos
 Proyecto educativo sobre la fauna
 Las fuentes de informacion aparecen debajo de cada respuesta
 La informacion puede tener errores por eso es importante consultar otras fuentes
+
+# Sonic — Asistente con inteligencia artificial
+
+## Descripcion
+Sonic es un asistente que utiliza inteligencia artificial para responder preguntas de los usuarios
+El proyecto fue creado como parte de una actividad de formacion en la que se trabajo la maqueta HTML y despues se desarrollo una aplicacion conectada a un modelo de IA mediante OpenRouter
+
+## Enlaces del proyecto
+- **Repositorio GitHub:** https://github.com/feliipevera/tu-asistente-con-IA
+- **Chatbot publicado:** https://tu-asistente-con-ia.vercel.app/
+
+## Tecnologias utilizadas
+- HTML para la maqueta inicial
+- React y TypeScript para la aplicacion
+- OpenRouter para la conexion con modelos de inteligencia artificial
+- Node.js y npm para ejecutar el proyecto
+- GitHub para guardar y compartir el codigo
+- Vercel para publicar la aplicacion
+
+## Funciones principales
+- Permite escribir preguntas y recibir respuestas de la IA
+- Permite utilizar los modelos gratuitos disponibles mediante OpenRouter
+- Cuenta con una interfaz sencilla para interactuar con el asistente
+- Incluye informacion sobre el uso de inteligencia artificial
+- Permite que diferentes personas ingresen desde sus propios navegadores
+
+## Uso por varios usuarios
+El proyecto permite que varias personas ingresen al chatbot desde sus propios navegadores
+Cada persona trabaja con su propia conversacion en la sesion que tiene abierta
+Actualmente no cuenta con registro de usuarios ni una base de datos para guardar conversaciones de forma permanente
+
+## Uso responsable de la inteligencia artificial
+Sonic informa al usuario que las respuestas son generadas mediante inteligencia artificial
+La IA puede cometer errores o entregar informacion incompleta por eso es importante revisar los datos antes de utilizarlos
+El proyecto contempla el uso de fuentes de consulta y busca evitar que la informacion no confirmada se presente como un hecho
+Las fuentes deben revisarse y no se debe asumir que una respuesta es correcta solamente porque la entrega el asistente
+
+## Conexion con OpenRouter
+La aplicacion utiliza OpenRouter para enviar las preguntas al modelo seleccionado y recibir las respuestas
+La clave de acceso se debe configurar como una variable de entorno del servidor
+**Importante:** nunca se debe subir la clave privada de OpenRouter a GitHub ni compartirla publicamente
+
+## Como ejecutar el proyecto
+
+### Requisitos
+- Node.js 20 o superior
+- npm
+- Una clave de acceso de OpenRouter
+
+### Instalacion
+Ingresar a la carpeta de la aplicacion
+
+```bash
+cd chatbot
+```
+Instalar las dependencias
+
+```bash
+npm install
+```
+Configurar la variable de entorno `OPENROUTER_API_KEY` en el entorno del servidor
+
+Iniciar el proyecto
+
+```bash
+npm run dev
+```
+
+## Pruebas y revision
+El proyecto incluye comandos para revisar su funcionamiento
+
+```bash
+npm run test
+npm run lint
+npm run build
+```
+
+## Archivos principales
+- `index.html` contiene la maqueta HTML inicial
+- `bitacora.md` contiene el registro del desarrollo
+- `chatbot/` contiene el codigo de la aplicacion
+- `chatbot/src/lib/openrouter.server.ts` contiene la conexion del servidor con OpenRouter
+- `chatbot/src/lib/sources.ts` contiene la informacion relacionada con las fuentes
+- `chatbot/src/routes/index.tsx` contiene la pantalla principal del asistente
+
+## Aprendizaje
+Con este proyecto aprendi a crear una interfaz y conectarla con un servicio de inteligencia artificial
+Tambien conoci el uso de OpenRouter y la importancia de proteger las claves de acceso y revisar la informacion que genera una IA
+
+## Estado del proyecto
+El chatbot se encuentra publicado y se comprobo su funcionamiento
+El proyecto puede seguir mejorando con nuevas funciones como el registro de usuarios y el almacenamiento de conversaciones

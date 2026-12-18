@@ -51,3 +51,38 @@ la pagina tiene las preguntas y respuestas preparadas y una opcion para mostrar 
 queda pendiente probarla con otro equipo para conocer su opinion y saber que otras cosas se pueden mejorar
 despues de esa prueba se pueden agregar los comentarios reales a esta bitacora
 
+# Bitacora del proyecto Sonic
+
+## Introduccion
+En este trabajo se desarrollo un asistente con inteligencia artificial llamado Sonic
+La idea fue crear una herramienta que pudiera responder preguntas de los usuarios de una forma sencilla y facil de utilizar
+
+## Desarrollo del trabajo
+Primero se realizo una maqueta en HTML para mostrar como seria la apariensia del asistente antes de construir la version final
+Despues se trabajo en la aplicacion Sonic y se agregaron las funciones para escribir preguntas recibir respuestas y seleccionar modelos disponibles
+Tambien se realizo la conexion con OpenRouter para que el asistente pudiera comunicarse con un modelo de inteligencia artificial
+
+## Decisiones tomadas
+- Se busco que la interfaz fuera sencilla para que cualquier persona pudiera usarla
+- Se tuvo en cuenta que pueden ingresar varios usuarios desde sus propios navegadores
+- Cada usuario maneja su propia conversacion en su sesion
+- Se aclara que las respuestas son generadas por inteligencia artificial
+- Se considero importante mostrar fuentes de consulta y evitar presentar informacion sin confirmar como si fuera una verdad segura
+- La clave de OpenRouter se maneja desde el servidor y no debe publicarse en el codigo del navegador
+
+## Pruebas realizadas
+Se comprobo el funcionamiento del chatbot publicado
+Se realizaron preguntas y se verifico que el asistente respondiera correctamente y que la conexion con el servicio estuviera funcionando
+
+## Resultado final
+El proyecto cuenta con una maqueta HTML y una aplicacion de chatbot conectada con OpenRouter
+El asistente quedo publicado para que otras personas puedan ingresar y probarlo
+
+## Aspectos por mejorar
+Mas adelante se podria agregar un sistema de cuentas para los usuarios y guardar sus conversaciones
+Tambien se pueden mejorar las fuentes de informacion y continuar realizando pruebas para que las respuestas sean mas confiables
+
+## Conclusion
+Este trabajo me permitio aprender como se puede crear una interfaz en HTML y conectarla con una inteligencia artificial
+Tambien aprendi que es importante revisar las respuestas y no confiar en toda la informacion que entrega una IA sin comprobarla
+Fue un proceso de aprendisaje en el que pude conocer nuevas herramientas y mejorar mis conocimientos de programacion
