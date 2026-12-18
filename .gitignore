@@ -1,0 +1,19 @@
+# Dependencias y compilados
+node_modules/
+dist/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+
+# Variables y secretos locales
+.env
+.env.*
+!.env.example
+*.local
+.dev.vars
+
+# Archivos del sistema y editores
+.DS_Store
+.vscode/
+.idea/
