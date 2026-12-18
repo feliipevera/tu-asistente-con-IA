@@ -1,52 +1,53 @@
-BITACORA DEL PROYECTO ORQUIDEA ASISTENTE DE FAUNA
+# Bitacora del proyecto Orquidea Asistente de Fauna
 
-1 la idea
-Queriamos hacer una pagina para conocer los animales de Colombia
-pensmos en un asistente llamado Sonic que responde preguntas es una simulacion o sea que no es una inteligencia de verdaad
-solo tiene tres respuestas ya preparadas
+##  1 La idea
+Queria hacer una pagina para conocer algunos animales de Colombia
+pense en crear un asistente que ayudara a responder preguntas sobre ellos
+la idea fue hacer algo sencillo para que cualquier persona pudiera usarlo
 
-2 armar la pagina
-Primero hicimos el esqueleto con un encabezado un centro y un pie en el encabezado pusimos el nombre Orquidea y dos enlaces
-uno lleva al asistente y el otro lleva a las laminass
-en el pie pusimus un texto chiquito con el credito
+##  2 La estructura
+primero empece organizando la pagina con un encabezado y varias secciones
+puse el nombre Orquidea y un espacio para mostrar el asistente
+tambien pense en los colores y en como queria que se viera la pagina
 
-3 colores y letras
-escogimos un azul oscuro para el fondo y un amarillo para los botones el color papel lo use para las tarjetas
-busque letras bonitas en google fonts
-una para los titulos y otra para los texxtos
+##  3 Los colores y el diseño
+escogi un fondo azul oscuro y use un color verde claro para resaltar algunas partes
+queria que las tarjetas fueran faciles de leer y que todo tuviera un orden
+ttambien trabaje para que la pagina se pudiera ver bien en diferentes pantallas
 
-4 la barra de busqueda
-Hicimos una barra donde se puede escribir debajo aparece una lista con tres preguntas
-el oso de anteojos el jaguar y el delfin rosado
-cuando escojo una pregunta aparece un boton de buscar
+##  4 Las preguntas
+agregue tres preguntas sobre animales
+Eel oso de anteojos el jaguar y el delfin rosado
+la idea era que el usuario pudiera escoger una pregunta y ver una respuesta preparada
 
-5 las fichas
-cada animal tiene su ficha con foto titulo respuesta y fuente la ficha sale como una ventanita encima de la pagina
-tiene un boton para volver al buscadorr
-las fotos las metimos dentro del mismo archivo para que no se pierdan
+##  5 Las respuestas
+prepare una respuesta para cada animal
+tambien agregue las fuentes para que las personas puedan consultar mas informacion
+asi el usuario no solamente recibe una respuesta sino que tambien puede revisar de donde sale la informacion
 
-6 el album
-Abajo hicimos tres tarjetas una por cada animal
-si le doy clic a una tarjeta se abre la misma ficha
-cada tarjeta muestra el nombre y el habitat del animal
+##  6 Los estados del asistente
+agregue un mensaje inicial para cuando la persona todavia no ha seleccionado una pregunta
+tambien inclui un mensaje de buscando informacion y un mensaje de error simulado
+Eesto ayuda a que el usuario entienda mejor lo que esta pasando en la pagina
 
-7 detalles finales
-Pusimos un boton que dice simular error para probar un mensaje de falla
-revise que se viera bien en el celular
-tambien hicimos que si alguien no quiere animaciones nada se mueva
+##  7 Las limitaciones y la ayuda
+agregue un aviso para explicar que el asistente no es una inteligencia artificial real
+tambien explique que solamente puede responder las tres preguntas que ya estan preparadas
+puse una seccion de ayuda para que el usuario pueda consultar con una persona si necesita mas informacion
 
-COMO FUNCIONA SIN JAVASCRIPT
-la pagina no tiene nada de javascript todo se hace solo con html y css
-paso 1 las preguntas son botoncitos redondos y solo deja escoger uno
-paso 2 el css mira cual esta marcado y muestra solo el boton de buscar de esa pregunta
-paso 3 el boton de buscar tiene una orden que dice abre esta fichaa
-paso 4 la ficha es una caja especial que html sabe abrir y cerrar sola
-paso 5 cuando se abre sale el mensaje buscando informacion y despues de un ratito se esconde y aparece la respuesta eso lo hace el css con un tiempo de espera
-paso 6 el boton volver al buscador cierra la ficha
-paso 7 la x limpia la pregunta escogida y vuelve la barra para escribir
-si escribo algo mio y le doy buscar sale un mensaje que me dice que elija una pregunta del album
+##  8 Las mejoras
+revise la pagina y realice algunos cambios para que fuera mas facil de entender
+mejore la forma de mostrar las preguntas y las respuestas
+tambien organice mejor los mensajes de carga y error
+agregue informacion sobre las limitaciones y una opcion de ayuda humana
 
-lO QUE APRENDI
-que con html y css se pueden hacer cosas que pense que necesitaban javascript
-que es mejor ir poco a poco y probar cada parte
-que las fotos dentro del archivo hacen que pese mas pero todo queda en un solo lugar
+## Lo que aprendi
+aprendi que con HTML y CSS se pueden crear paginas con diferentes interacciones sin necesidad de usar JavaScript
+tambien entendi que es importante explicar las limitaciones de un proyecto para que las personas sepan que pueden hacer y que no
+aprendi que una pagina no solamente debe verse bonita tambien debe ser facil de entender y utilizar
+
+## Pruebas y mejoras pendientes
+la pagina tiene las preguntas y respuestas preparadas y una opcion para mostrar un error simulado
+queda pendiente probarla con otro equipo para conocer su opinion y saber que otras cosas se pueden mejorar
+despues de esa prueba se pueden agregar los comentarios reales a esta bitacora
+
