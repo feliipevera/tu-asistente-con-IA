@@ -154,9 +154,6 @@ function Index() {
 
   return (
     <div className="sonic" style={{ "--escena": `url("${escena.url}")` } as CSSProperties}>
-<<<<<<< HEAD
-      <header><div className="bar"><span className="mark" aria-hidden="true">S</span><div><h1>Sonic</h1><small>Asistente educativo sobre fauna colombiana</small></div><span className="sim">Modelos gratuitos · OpenRouter</span></div></header>
-=======
       <header>
         <div className="bar">
           <span className="mark" aria-hidden="true">
@@ -164,12 +161,11 @@ function Index() {
           </span>
           <div>
             <h1>Sonic</h1>
-            <small>Orquídea · Chat de fauna</small>
+            <small>Asistente educativo sobre fauna colombiana</small>
           </div>
           <span className="sim">Modelos gratuitos · OpenRouter</span>
         </div>
-      </header>
->>>>>>> 5acc819 (Mejora formato y valida chatbot)
+      </header>{" "}
       <main>
         {view === "closed" && (
           <section className="closed" aria-labelledby="closed-title">
